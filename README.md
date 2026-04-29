@@ -1,2 +1,1 @@
-# git_test
-Repository for git test
+Hello Odin
